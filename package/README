@@ -7,15 +7,15 @@
 ## Installation
 Install the add-on on:
 Search Heads - The add-on contains search time extractions
-Indexers - Needed for index time operations in case the syslog flow is targetting this instances
-Heavy Forwaders - Needed for index time operations in case the syslog flow is targetting this instances
+Indexers - Needed for index time operations in case the syslog flow is targeting these instances
+Heavy Forwarders - Needed for index time operations in case the syslog flow is targeting these instances
 
 ## Configuration
 ### Splunk
 - Configure a new index (e.g. wifi) for the new logs
 
 #### Receiving syslogs on Splunk
-NOTE: Its recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, etc).
+NOTE: It's recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, etc).
 - Configure new TCP port (e.g. 514) pointing to the new index using the "aruba:syslog" sourcetype
 
 #### Monitoring log files
@@ -23,7 +23,7 @@ NOTE: Its recommended to use a separate and dedicated syslog solution (e.g. rsys
 
 ### Aruba
 - Configure syslog outputs
-For more information please refer to the [Aruba documentation](http://www.aruba.com/).
+For more information please refer to the [Aruba documentation](https://arubanetworking.hpe.com/techdocs/CLI-Bank/Content/aos8/logging.htm).
 
 ## Troubleshooting
 

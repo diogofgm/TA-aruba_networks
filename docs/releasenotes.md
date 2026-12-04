@@ -7,7 +7,7 @@ nav_order: 2
 
 ## v1.1.1 - January 2024
 
-- Improvemnts in index-time sourcetype renaming
+- Improvements in index-time sourcetype renaming
 - Added extraction to aruba:ucm
 
 ## v1.1.0 - August 2022
@@ -25,9 +25,9 @@ nav_order: 2
 - Removed unused REGEX
 - Added missing sourcetype renaming for FW Visibility
 - Added missing sourcetype aruba:fw_visibility and rename old sourcetype for compatibility
-- Added missing extractions for aurba:httpd
+- Added missing extractions for aruba:httpd
 - Added url related fields to aruba:httpd
-- Added mssing extractions for aruba:aaa
+- Added missing extractions for aruba:aaa
 
 
 ## v0.1.2 - July 2020
@@ -43,11 +43,11 @@ nav_order: 2
 
 ## v0.1.0 - September 2019
 
-- Public release to splunkbase
+- Public release to Splunkbase
 
 ### Major features
 
 - Sourcetype renaming depending on log type
 - Field extractions
 - Event description enrichment
-- Event types and tags assignment for CIM compliancy
+- Event types and tags assignment for CIM compliance
