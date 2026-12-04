@@ -9,7 +9,7 @@ nav_order: 5
 
 ### Receiving syslogs on Splunk
 {: .important }
-> Its recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, etc).
+> It's recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, etc).
 - Configure new TCP port (e.g. 514) pointing to the new index using the "aruba:syslog" sourcetype
 
 ### Monitoring log files
@@ -17,4 +17,4 @@ nav_order: 5
 
 ## Aruba
 - Configure syslog outputs
-For more information please refer to the [Aruba documentation](http://support.arubanetworks.com/default.aspx).
+For more information please refer to the [Aruba documentation](https://arubanetworking.hpe.com/techdocs/CLI-Bank/Content/aos8/logging.htm).

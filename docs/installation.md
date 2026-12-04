@@ -20,7 +20,7 @@ Reference the tables below to determine where and how to install this add-on in 
 
 ### Where to install this add-on
 
-Unless otherwise noted, all supported apps can be safely installed to all tiers of a distributed Splunk platform deployment. See [Where to install Splunk add-ons](http://docs.splunk.com/Documentation/AddOns/released/Overview/Wheretoinstall) in Splunk Add-ons for more information.
+Unless otherwise noted, all supported apps can be safely installed to all tiers of a distributed Splunk platform deployment. See [Where to install Splunk add-ons](https://docs.splunk.com/Documentation/AddOns/released/Overview/Wheretoinstall) in Splunk Add-ons for more information.
 
 This table provides a reference for installing this specific add-on to a distributed deployment of Splunk Enterprise.
 
@@ -45,9 +45,9 @@ This table provides a quick reference for the compatibility of this add-on with 
 
 ## Installation walkthroughs
 
-The Splunk Add-Ons manual includes an [Installing add-ons](http://docs.splunk.com/Documentation/AddOns/released/Overview/Installingadd-ons) guide that helps you successfully install any add-on to your Splunk platform.
+The Splunk Add-ons manual includes an [Installing add-ons](https://docs.splunk.com/Documentation/AddOns/released/Overview/Installingadd-ons) guide that helps you successfully install any add-on to your Splunk platform.
 For a walkthrough of the installation procedure, follow the link that matches your deployment scenario:
 
-- [Single-instance Splunk Enterprise](http://docs.splunk.com/Documentation/AddOns/released/Overview/Singleserverinstall)
-- [Distributed Splunk Enterprise](http://docs.splunk.com/Documentation/AddOns/released/Overview/Distributedinstall)
-- [Splunk Cloud](http://docs.splunk.com/Documentation/AddOns/released/Overview/SplunkCloudinstall)
+- [Single-instance Splunk Enterprise](https://docs.splunk.com/Documentation/AddOns/released/Overview/Singleserverinstall)
+- [Distributed Splunk Enterprise](https://docs.splunk.com/Documentation/AddOns/released/Overview/Distributedinstall)
+- [Splunk Cloud](https://docs.splunk.com/Documentation/AddOns/released/Overview/SplunkCloudinstall)
